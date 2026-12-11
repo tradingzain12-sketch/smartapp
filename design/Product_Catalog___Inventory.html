@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog &amp; Inventory — SMARTBIZ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e099abccede1c99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#005454',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E6E',
+        'light-on-primary-container': '#9DEDEC',
+        'light-secondary': '#974800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF9244',
+        'light-on-secondary-container': '#6B3100',
+        'light-tertiary': '#743C1D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#915332',
+        'light-on-tertiary-container': '#FFD8C6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#15803D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#14532D',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#78350F',
+        'light-background': '#F7FAF9',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF9',
+        'light-surface-dim': '#D7DBDA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEEEE',
+        'light-surface-container-high': '#E6E9E8',
+        'light-surface-container-highest': '#E0E3E2',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#DAE5E4',
+        'light-on-surface-variant': '#3E4948',
+        'light-outline': '#6B7575',
+        'light-outline-variant': '#BEC9C8',
+        'light-inverse-surface': '#2D3131',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#84D4D3',
+        'dark-primary': '#84D4D3',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#0D6E6E',
+        'dark-on-primary-container': '#9DEDEC',
+        'dark-secondary': '#FFB689',
+        'dark-on-secondary': '#512400',
+        'dark-secondary-container': '#AE5401',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-tertiary': '#FFB692',
+        'dark-on-tertiary': '#532205',
+        'dark-tertiary-container': '#915332',
+        'dark-on-tertiary-container': '#FFD8C6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#4ADE80',
+        'dark-on-success': '#052E16',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#BBF7D0',
+        'dark-warning': '#FBBF24',
+        'dark-on-warning': '#451A03',
+        'dark-warning-container': '#78350F',
+        'dark-on-warning-container': '#FEF3C7',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E2',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A3A',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E2',
+        'dark-surface-variant': '#3E4948',
+        'dark-on-surface-variant': '#BEC9C8',
+        'dark-outline': '#889392',
+        'dark-outline-variant': '#3E4948',
+        'dark-inverse-surface': '#E0E3E2',
+        'dark-inverse-on-surface': '#2D3131',
+        'dark-inverse-primary': '#016A6A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '10px',
+        'xl': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Chivo"', 'sans-serif'],
+        'headline': ['"Chivo"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@600;700&amp;family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface dark:bg-dark-surface border-x border-light-outline-variant dark:border-dark-outline-variant">
+
+    <!-- Top App Header (Shell Parity with SmartPosScanner) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_pharmacy</span>
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight" data-design-text-token="title-md">Al-Shifa</h1>
+          <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Main Branch</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <!-- COMPONENT: badge-success -->
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container dark:bg-dark-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">
+          <span class="w-2 h-2 rounded-full bg-light-success dark:bg-dark-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm">Synced</span>
+        </span>
+
+        <button id="lang-toggle" type="button" aria-label="Switch language" class="h-9 px-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span data-design-text-token="label-sm">EN / اردو</span>
+        </button>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Inventory Content -->
+    <main class="flex-1 flex flex-col gap-gutter-md p-page-margin pb-24">
+
+      <!-- Page Title & Primary Action -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Catalog &amp; Stock</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Batch &amp; expiry ledger</p>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button id="add-product-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-11 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Add Product</span>
+        </button>
+      </div>
+
+      <!-- Inventory Health Metrics -->
+      <section aria-label="Inventory summary" class="grid grid-cols-3 gap-gutter-sm items-stretch">
+        <div class="h-full rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Active SKUs</span>
+          <span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">1,248</span>
+        </div>
+        <div class="h-full rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Low Stock</span>
+          <span class="font-headline text-headline-md text-light-warning dark:text-dark-warning tabular-nums" data-design-text-token="headline-md">14</span>
+        </div>
+        <div class="h-full rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Expiring</span>
+          <span class="font-headline text-headline-md text-light-error dark:text-dark-error tabular-nums" data-design-text-token="headline-md">6</span>
+        </div>
+      </section>
+
+      <!-- Search & Filter Controls -->
+      <section aria-label="Search and filter catalog" class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+          <span class="sr-only">Search medicines by brand, generic, barcode, or batch</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">search</span>
+            <input id="catalog-search" type="search" placeholder="Search brand, generic, EAN-13, or batch" class="w-full min-h-11 pl-10 pr-gutter-md rounded bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </label>
+
+        <!-- Filter Chips -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs" role="group" aria-label="Filter by stock status">
+          <button type="button" data-filter="all" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm shrink-0">All (4)</button>
+          <button type="button" data-filter="low" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm shrink-0">Low Stock</button>
+          <button type="button" data-filter="expiring" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm shrink-0">Expiring</button>
+          <button type="button" data-filter="expired" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm shrink-0">Expired</button>
+        </div>
+      </section>
+
+      <!-- Medicine Catalog List -->
+      <section aria-label="Medicine inventory list" id="catalog-list" class="flex flex-col gap-gutter-sm">
+
+        <!-- Product 1: Augmentin 625mg Duo -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="ok" data-search="augmentin 625mg duo amoxicillin gsk 8964001029384 ag-904" class="catalog-card rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Augmentin 625mg Duo</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Amoxicillin · Tablet · GSK</p>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container dark:bg-dark-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">In Stock</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low rounded p-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">On Hand</span>
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">14 Boxes (420 Tabs)</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Buy / Retail</span>
+              <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-md">Rs. 410 / Rs. 480</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">EAN 8964001029384</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1 Box = 3 Strips · 30 Tabs</span>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Batch #AG-904 · Exp 08/2027</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">
+                <span data-design-text-token="label-sm">Adjust</span>
+              </button>
+              <button type="button" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:underline">
+                <span data-design-text-token="label-sm">Label</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Product 2: Panadol Extra 500mg (Low Stock) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="low" data-search="panadol extra 500mg paracetamol caffeine haleon 8964001055120 pn-412" class="catalog-card rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Panadol Extra 500mg</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Paracetamol · Tablet · Haleon</p>
+            </div>
+            <!-- COMPONENT: badge-warning -->
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container dark:bg-dark-warning-container dark:text-dark-on-warning-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Low Stock</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low rounded p-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">On Hand</span>
+              <span class="font-mono text-mono-md text-light-warning dark:text-dark-warning tabular-nums" data-design-text-token="mono-md">2 Boxes (200 Tabs)</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Buy / Retail</span>
+              <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-md">Rs. 850 / Rs. 1,000</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">EAN 8964001055120</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1 Box = 10 Strips · 100 Tabs</span>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Batch #PN-412 · Exp 11/2027</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">
+                <span data-design-text-token="label-sm">Reorder</span>
+              </button>
+              <button type="button" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:underline">
+                <span data-design-text-token="label-sm">Label</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Product 3: Risek 40mg Capsules (Expiring Soon) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="expiring" data-search="risek 40mg capsules omeprazole getz pharma 8964001088431 rs-118" class="catalog-card rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Risek 40mg Capsules</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Omeprazole · Capsule · Getz</p>
+            </div>
+            <!-- COMPONENT: badge-warning -->
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container dark:bg-dark-warning-container dark:text-dark-on-warning-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Exp 02/2027</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low rounded p-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">On Hand</span>
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">6 Boxes (84 Caps)</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Buy / Retail</span>
+              <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-md">Rs. 400 / Rs. 480</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">EAN 8964001088431</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1 Box = 2 Strips · 14 Caps</span>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Batch #RS-118 · Exp 02/2027</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline">
+                <span data-design-text-token="label-sm">Adjust</span>
+              </button>
+              <button type="button" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:underline">
+                <span data-design-text-token="label-sm">Label</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Product 4: Amoxil 250mg Syrup (Expired / Blocked) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="expired" data-search="amoxil 250mg syrup amoxicillin gsk 8964001099210 am-102" class="catalog-card rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Amoxil 250mg Syrup</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Amoxicillin · Suspension · GSK</p>
+            </div>
+            <!-- COMPONENT: badge-error -->
+            <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container dark:bg-dark-error-container dark:text-dark-on-error-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Expired</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low rounded p-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Quarantined</span>
+              <span class="font-mono text-mono-md text-light-error dark:text-dark-error tabular-nums" data-design-text-token="mono-md">3 Bottles (Blocked)</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Buy / Retail</span>
+              <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-md">Rs. 165 / Rs. 195</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">EAN 8964001099210</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1 Bottle · 90ml</span>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-error dark:text-dark-error tabular-nums" data-design-text-token="mono-sm">Batch #AM-102 · Exp 11/2026</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="font-label text-label-sm text-light-error dark:text-dark-error hover:underline">
+                <span data-design-text-token="label-sm">Return Batch</span>
+              </button>
+            </div>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Empty State (shown when search/filter yields 0 items) -->
+      <div id="catalog-empty" class="hidden rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl text-center flex-col items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">inventory_2</span>
+        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">No matching medicines</p>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Try another brand name, generic, or barcode, or add a new product.</p>
+      </div>
+
+    </main>
+
+    <!-- Sticky Bottom Navigation (Shell Parity with SmartPosScanner) -->
+    <div class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <nav aria-label="Primary navigation" class="grid grid-cols-4 px-gutter-sm py-gutter-xs">
+        <a href="#pos" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">point_of_sale</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">POS</span>
+        </a>
+        <a href="#inventory" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">inventory_2</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Inventory</span>
+        </a>
+        <a href="#invoices" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Invoices</span>
+        </a>
+        <a href="#more" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">More</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var activeFilter = 'all';
+      var searchInput = document.getElementById('catalog-search');
+      var cards = document.querySelectorAll('.catalog-card');
+      var emptyEl = document.getElementById('catalog-empty');
+
+      function applyFilters() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var visibleCount = 0;
+        cards.forEach(function (card) {
+          var matchesFilter = activeFilter === 'all' || card.dataset.status === activeFilter;
+          var matchesSearch = !query || (card.dataset.search || '').indexOf(query) !== -1;
+          if (matchesFilter && matchesSearch) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+        if (visibleCount === 0) {
+          emptyEl.classList.remove('hidden');
+          emptyEl.classList.add('flex');
+        } else {
+          emptyEl.classList.add('hidden');
+          emptyEl.classList.remove('flex');
+        }
+      }
+
+      document.querySelectorAll('.filter-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(function (c) {
+            c.className = 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm shrink-0';
+          });
+          chip.className = 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm shrink-0';
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart POS &amp; Barcode Scanner — SMARTBIZ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e099abccede1c99===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#005454',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E6E',
+        'light-on-primary-container': '#9DEDEC',
+        'light-secondary': '#974800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF9244',
+        'light-on-secondary-container': '#6B3100',
+        'light-tertiary': '#743C1D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#915332',
+        'light-on-tertiary-container': '#FFD8C6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#15803D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#14532D',
+        'light-warning': '#B45309',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#78350F',
+        'light-background': '#F7FAF9',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF9',
+        'light-surface-dim': '#D7DBDA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEEEE',
+        'light-surface-container-high': '#E6E9E8',
+        'light-surface-container-highest': '#E0E3E2',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#DAE5E4',
+        'light-on-surface-variant': '#3E4948',
+        'light-outline': '#6B7575',
+        'light-outline-variant': '#BEC9C8',
+        'light-inverse-surface': '#2D3131',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#84D4D3',
+        'dark-primary': '#84D4D3',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#0D6E6E',
+        'dark-on-primary-container': '#9DEDEC',
+        'dark-secondary': '#FFB689',
+        'dark-on-secondary': '#512400',
+        'dark-secondary-container': '#AE5401',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-tertiary': '#FFB692',
+        'dark-on-tertiary': '#532205',
+        'dark-tertiary-container': '#915332',
+        'dark-on-tertiary-container': '#FFD8C6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#4ADE80',
+        'dark-on-success': '#052E16',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#BBF7D0',
+        'dark-warning': '#FBBF24',
+        'dark-on-warning': '#451A03',
+        'dark-warning-container': '#78350F',
+        'dark-on-warning-container': '#FEF3C7',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E2',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A3A',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E2',
+        'dark-surface-variant': '#3E4948',
+        'dark-on-surface-variant': '#BEC9C8',
+        'dark-outline': '#889392',
+        'dark-outline-variant': '#3E4948',
+        'dark-inverse-surface': '#E0E3E2',
+        'dark-inverse-on-surface': '#2D3131',
+        'dark-inverse-primary': '#016A6A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '10px',
+        'xl': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Chivo"', 'sans-serif'],
+        'headline': ['"Chivo"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@600;700&amp;family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface dark:bg-dark-surface border-x border-light-outline-variant dark:border-dark-outline-variant">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_pharmacy</span>
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight" data-design-text-token="title-md">Al-Shifa</h1>
+          <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Main Branch</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <!-- COMPONENT: badge-success -->
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container dark:bg-dark-success-container dark:text-dark-on-success-container font-label text-label-sm shrink-0">
+          <span class="w-2 h-2 rounded-full bg-light-success dark:bg-dark-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm">Synced</span>
+        </span>
+
+        <button id="lang-toggle" type="button" aria-label="Switch language" class="h-9 px-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span data-design-text-token="label-sm">EN / اردو</span>
+        </button>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:border-dark-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main POS Workspace -->
+    <main class="flex-1 flex flex-col gap-gutter-md p-page-margin pb-36">
+
+      <!-- Smart Barcode Scanner Card -->
+      <section aria-label="Smart Barcode Scanner" class="rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+        <!-- Camera Viewfinder -->
+        <div class="relative bg-dark-surface-container-lowest text-dark-on-surface p-gutter-md flex flex-col justify-between min-h-40">
+          <div class="flex items-center justify-between gap-gutter-sm z-10">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface font-mono text-mono-sm">
+              <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="mono-sm">Rear · EAN-13 / Code 128</span>
+            </span>
+            <div class="flex items-center gap-gutter-xs">
+              <button id="flash-btn" type="button" aria-label="Toggle flashlight" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">flashlight_on</span>
+              </button>
+              <button type="button" aria-label="Switch camera" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cameraswitch</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Reticle & Laser Line -->
+          <div class="my-gutter-md mx-auto w-full max-w-xs border-2 border-dark-primary rounded-md px-gutter-lg py-gutter-md flex flex-col items-center justify-center gap-gutter-xs bg-dark-surface-container-low/40">
+            <div class="w-full h-0.5 bg-dark-secondary"></div>
+            <p class="font-mono text-mono-sm text-dark-on-surface-variant text-center" data-design-text-token="mono-sm">Align medicine barcode inside frame</p>
+          </div>
+
+          <!-- Primary Scan Action -->
+          <div class="flex items-center justify-between gap-gutter-sm z-10">
+            <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Duplicate guard ON</span>
+            <button id="simulate-scan-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">barcode_scanner</span>
+              <span data-design-text-token="label-sm">Test Scan</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Scan Feedback Strip -->
+        <div id="scan-feedback" role="status" class="px-gutter-md py-gutter-sm bg-light-success-container text-light-on-success-container dark:bg-dark-success-container dark:text-dark-on-success-container border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs min-w-0">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">check_circle</span>
+            <p id="scan-feedback-text" class="font-body text-body-md truncate" data-design-text-token="body-md">Scanned 8964001029384 · Augmentin 625mg added</p>
+          </div>
+          <span class="font-mono text-mono-sm shrink-0 tabular-nums" data-design-text-token="mono-sm">04:06</span>
+        </div>
+
+        <!-- Manual Barcode / Medicine Search -->
+        <div class="p-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Manual barcode or medicine lookup</span>
+            <div class="relative flex items-center gap-gutter-xs">
+              <div class="relative flex-1 flex items-center">
+                <span class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">qr_code_2</span>
+                <input id="manual-search" type="search" placeholder="Enter EAN-13, SKU, or generic name" class="w-full min-h-11 pl-10 pr-gutter-md rounded bg-light-surface-container-low text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant dark:border-dark-outline-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <button type="button" aria-label="Add product manually" class="min-h-11 px-gutter-md rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-primary dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add</span>
+              </button>
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <!-- Active Sale Header -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Current Sale</h2>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-mono text-mono-sm tabular-nums">
+            <span data-design-text-token="mono-sm">3</span>
+          </span>
+        </div>
+        <button type="button" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary hover:underline">
+          <span data-design-text-token="label-sm">Hold Bill</span>
+        </button>
+      </div>
+
+      <!-- Scanned Medicine Cart List (Box / Strip / Tablet Conversion) -->
+      <section aria-label="Scanned medicines" id="cart-list" class="flex flex-col gap-gutter-sm">
+
+        <!-- Item 1: Augmentin 625mg -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="augmentin" class="rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Augmentin 625mg Duo</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-md">Amoxicillin · 1 Box = 3 Strips (30 Tabs)</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums shrink-0 item-line-total" data-design-text-token="mono-md">Rs. 480</span>
+          </header>
+
+          <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <!-- Unit Conversion Pills -->
+            <div class="inline-flex items-center gap-gutter-xs" role="group" aria-label="Select unit">
+              <button type="button" data-unit="Box" data-price="480" data-tabs="30" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm">Box</button>
+              <button type="button" data-unit="Strip" data-price="160" data-tabs="10" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Strip</button>
+              <button type="button" data-unit="Tab" data-price="16" data-tabs="1" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Tab</button>
+            </div>
+
+            <!-- Quantity Stepper -->
+            <div class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded px-gutter-xs py-gutter-xs">
+              <button type="button" aria-label="Decrease quantity" class="qty-dec w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+              </button>
+              <span class="qty-val font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface w-6 text-center tabular-nums" data-design-text-token="mono-md">1</span>
+              <button type="button" aria-label="Increase quantity" class="qty-inc w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums item-stock-note" data-design-text-token="mono-sm">Batch #AG-904 · Deducts 30 Tabs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Exp 08/2027</span>
+          </footer>
+        </article>
+
+        <!-- Item 2: Panadol Extra -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="panadol" class="rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Panadol Extra 500mg</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Paracetamol + Caffeine · 1 Box = 10 Strips (100 Tabs)</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums shrink-0 item-line-total" data-design-text-token="mono-md">Rs. 200</span>
+          </header>
+
+          <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="inline-flex items-center gap-gutter-xs" role="group" aria-label="Select unit">
+              <button type="button" data-unit="Box" data-price="1000" data-tabs="100" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Box</button>
+              <button type="button" data-unit="Strip" data-price="100" data-tabs="10" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm">Strip</button>
+              <button type="button" data-unit="Tab" data-price="10" data-tabs="1" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Tab</button>
+            </div>
+
+            <div class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded px-gutter-xs py-gutter-xs">
+              <button type="button" aria-label="Decrease quantity" class="qty-dec w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+              </button>
+              <span class="qty-val font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface w-6 text-center tabular-nums" data-design-text-token="mono-md">2</span>
+              <button type="button" aria-label="Increase quantity" class="qty-inc w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums item-stock-note" data-design-text-token="mono-sm">Batch #PN-412 · Deducts 20 Tabs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Exp 11/2027</span>
+          </footer>
+        </article>
+
+        <!-- Item 3: Risek 40mg (Near Expiry Warning) -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-id="risek" class="rounded bg-light-surface-container-lowest border border-light-outline-variant dark:bg-dark-surface-container-lowest dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Risek 40mg Capsules</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Omeprazole · 1 Box = 2 Strips (14 Caps)</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums shrink-0 item-line-total" data-design-text-token="mono-md">Rs. 240</span>
+          </header>
+
+          <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <div class="inline-flex items-center gap-gutter-xs" role="group" aria-label="Select unit">
+              <button type="button" data-unit="Box" data-price="480" data-tabs="14" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Box</button>
+              <button type="button" data-unit="Strip" data-price="240" data-tabs="7" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm">Strip</button>
+              <button type="button" data-unit="Cap" data-price="35" data-tabs="1" class="unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Cap</button>
+            </div>
+
+            <div class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded px-gutter-xs py-gutter-xs">
+              <button type="button" aria-label="Decrease quantity" class="qty-dec w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+              </button>
+              <span class="qty-val font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface w-6 text-center tabular-nums" data-design-text-token="mono-md">1</span>
+              <button type="button" aria-label="Increase quantity" class="qty-inc w-7 h-7 rounded flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </button>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums item-stock-note" data-design-text-token="mono-sm">Batch #RS-118 · Deducts 7 Caps</span>
+            <!-- COMPONENT: badge-warning -->
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container dark:bg-dark-warning-container dark:text-dark-on-warning-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Exp 02/2027</span>
+            </span>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Discount & Payment Summary -->
+      <section aria-label="Discount and payment summary" class="rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Invoice Discount</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" data-disc="0" class="disc-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-mono text-mono-sm">0%</button>
+            <button type="button" data-disc="5" class="disc-btn px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary dark:bg-dark-secondary dark:text-dark-on-secondary font-mono text-mono-sm">5%</button>
+            <button type="button" data-disc="10" class="disc-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-mono text-mono-sm">10% Max</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+          <span id="subtotal-val" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">Rs. 920</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Discount (<span id="disc-pct-label">5</span>%)</span>
+          <span id="discount-val" class="font-mono text-mono-md text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="mono-md">- Rs. 46</span>
+        </div>
+
+        <!-- Payment Method -->
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Payment</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" class="pay-btn px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm">Cash</button>
+            <button type="button" class="pay-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Card</button>
+            <button type="button" class="pay-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm">Digital</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Checkout & Navigation Dock -->
+    <div class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <!-- Checkout Bar -->
+      <div class="px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div>
+          <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Net Payable</p>
+          <p id="net-total-val" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">Rs. 874</p>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="complete-sale-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm min-h-11 px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-lg">Complete Sale</span>
+        </button>
+      </div>
+
+      <!-- Bottom App Navigation -->
+      <nav aria-label="Primary navigation" class="grid grid-cols-4 px-gutter-sm py-gutter-xs">
+        <a href="#pos" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">point_of_sale</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">POS</span>
+        </a>
+        <a href="#inventory" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Inventory</span>
+        </a>
+        <a href="#invoices" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Invoices</span>
+        </a>
+        <a href="#more" class="flex flex-col items-center justify-center py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">More</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var discPct = 5;
+
+      function recalc() {
+        var subtotal = 0;
+        document.querySelectorAll('#cart-list article').forEach(function (card) {
+          var activePill = card.querySelector('.unit-pill.bg-light-primary');
+          var price = Number(activePill ? activePill.dataset.price : 0);
+          var tabsPerUnit = Number(activePill ? activePill.dataset.tabs : 1);
+          var qty = Number(card.querySelector('.qty-val').textContent || 1);
+          var lineTotal = price * qty;
+          subtotal += lineTotal;
+          card.querySelector('.item-line-total').textContent = 'Rs. ' + lineTotal.toLocaleString();
+          var unitLabel = activePill && activePill.dataset.unit === 'Cap' ? 'Caps' : 'Tabs';
+          var batchText = card.querySelector('.item-stock-note').textContent.split('·')[0].trim();
+          card.querySelector('.item-stock-note').textContent = batchText + ' · Deducts ' + (qty * tabsPerUnit) + ' ' + unitLabel;
+        });
+
+        var discAmt = Math.round((subtotal * discPct) / 100);
+        var net = Math.max(0, subtotal - discAmt);
+        document.getElementById('subtotal-val').textContent = 'Rs. ' + subtotal.toLocaleString();
+        document.getElementById('disc-pct-label').textContent = String(discPct);
+        document.getElementById('discount-val').textContent = '- Rs. ' + discAmt.toLocaleString();
+        document.getElementById('net-total-val').textContent = 'Rs. ' + net.toLocaleString();
+      }
+
+      document.querySelectorAll('.unit-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var group = btn.parentElement;
+          group.querySelectorAll('.unit-pill').forEach(function (b) {
+            b.className = 'unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm';
+          });
+          btn.className = 'unit-pill px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm';
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.qty-inc').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var valEl = btn.parentElement.querySelector('.qty-val');
+          valEl.textContent = String(Number(valEl.textContent) + 1);
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.qty-dec').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var valEl = btn.parentElement.querySelector('.qty-val');
+          var cur = Number(valEl.textContent);
+          if (cur > 1) {
+            valEl.textContent = String(cur - 1);
+            recalc();
+          }
+        });
+      });
+
+      document.querySelectorAll('.disc-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          discPct = Number(btn.dataset.disc);
+          document.querySelectorAll('.disc-btn').forEach(function (b) {
+            b.className = 'disc-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-mono text-mono-sm';
+          });
+          btn.className = 'disc-btn px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary dark:bg-dark-secondary dark:text-dark-on-secondary font-mono text-mono-sm';
+          recalc();
+        });
+      });
+
+      document.querySelectorAll('.pay-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.pay-btn').forEach(function (b) {
+            b.className = 'pay-btn px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant dark:border-dark-outline-variant font-label text-label-sm';
+          });
+          btn.className = 'pay-btn px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary dark:bg-dark-primary dark:text-dark-on-primary font-label text-label-sm';
+        });
+      });
+
+      var scanMessages = [
+        { ok: true, text: 'Duplicate guard: 8964001029384 already in cart (0.8s)' },
+        { ok: false, text: 'Blocked: Batch #AM-102 expired 11/2026 — cannot sell' },
+        { ok: true, text: 'Scanned 8964001029384 · Augmentin 625mg verified' }
+      ];
+      var scanIdx = 0;
+      document.getElementById('simulate-scan-btn').addEventListener('click', function () {
+        var msg = scanMessages[scanIdx % scanMessages.length];
+        scanIdx++;
+        var banner = document.getElementById('scan-feedback');
+        var textEl = document.getElementById('scan-feedback-text');
+        textEl.textContent = msg.text;
+        if (msg.ok) {
+          banner.className = 'px-gutter-md py-gutter-sm bg-light-success-container text-light-on-success-container dark:bg-dark-success-container dark:text-dark-on-success-container border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm';
+        } else {
+          banner.className = 'px-gutter-md py-gutter-sm bg-light-error-container text-light-on-error-container dark:bg-dark-error-container dark:text-dark-on-error-container border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm';
+        }
+      });
+
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+      });
+
+      document.getElementById('complete-sale-btn').addEventListener('click', function () {
+        var total = document.getElementById('net-total-val').textContent;
+        document.getElementById('scan-feedback-text').textContent = 'Invoice #INV-2026-0418 generated (' + total + ') · Ready to print';
+      });
+    })();
+  </script>
+
+
+</body></html>

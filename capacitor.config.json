@@ -1,0 +1,11 @@
+{
+  "appId": "com.smartbiz.pos",
+  "appName": "SMARTBIZ",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

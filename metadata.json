@@ -1,0 +1,6 @@
+{
+  "name": "SMARTBIZ",
+  "description": "Multi-tenant retail POS, barcode scanner, batch & expiry inventory ledger, AI purchase invoice OCR reader, and sales analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

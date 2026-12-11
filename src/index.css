@@ -1,0 +1,199 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-light-primary: #005454;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0D6E6E;
+  --color-light-on-primary-container: #9DEDEC;
+  --color-light-secondary: #974800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FF9244;
+  --color-light-on-secondary-container: #6B3100;
+  --color-light-tertiary: #743C1D;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #915332;
+  --color-light-on-tertiary-container: #FFD8C6;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-success: #15803D;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #DCFCE7;
+  --color-light-on-success-container: #14532D;
+  --color-light-warning: #B45309;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FEF3C7;
+  --color-light-on-warning-container: #78350F;
+  --color-light-background: #F7FAF9;
+  --color-light-on-background: #181C1C;
+  --color-light-surface: #F7FAF9;
+  --color-light-surface-dim: #D7DBDA;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F3;
+  --color-light-surface-container: #EBEEEE;
+  --color-light-surface-container-high: #E6E9E8;
+  --color-light-surface-container-highest: #E0E3E2;
+  --color-light-on-surface: #181C1C;
+  --color-light-surface-variant: #DAE5E4;
+  --color-light-on-surface-variant: #3E4948;
+  --color-light-outline: #6B7575;
+  --color-light-outline-variant: #BEC9C8;
+  --color-light-inverse-surface: #2D3131;
+  --color-light-inverse-on-surface: #EEF1F0;
+  --color-light-inverse-primary: #84D4D3;
+
+  --color-dark-primary: #84D4D3;
+  --color-dark-on-primary: #003737;
+  --color-dark-primary-container: #0D6E6E;
+  --color-dark-on-primary-container: #9DEDEC;
+  --color-dark-secondary: #FFB689;
+  --color-dark-on-secondary: #512400;
+  --color-dark-secondary-container: #AE5401;
+  --color-dark-on-secondary-container: #FFEDE3;
+  --color-dark-tertiary: #FFB692;
+  --color-dark-on-tertiary: #532205;
+  --color-dark-tertiary-container: #915332;
+  --color-dark-on-tertiary-container: #FFD8C6;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-success: #4ADE80;
+  --color-dark-on-success: #052E16;
+  --color-dark-success-container: #14532D;
+  --color-dark-on-success-container: #BBF7D0;
+  --color-dark-warning: #FBBF24;
+  --color-dark-on-warning: #451A03;
+  --color-dark-warning-container: #78350F;
+  --color-dark-on-warning-container: #FEF3C7;
+  --color-dark-background: #101414;
+  --color-dark-on-background: #E0E3E2;
+  --color-dark-surface: #101414;
+  --color-dark-surface-dim: #101414;
+  --color-dark-surface-bright: #363A3A;
+  --color-dark-surface-container-lowest: #0B0F0F;
+  --color-dark-surface-container-low: #181C1C;
+  --color-dark-surface-container: #1C2020;
+  --color-dark-surface-container-high: #272B2B;
+  --color-dark-surface-container-highest: #313635;
+  --color-dark-on-surface: #E0E3E2;
+  --color-dark-surface-variant: #3E4948;
+  --color-dark-on-surface-variant: #BEC9C8;
+  --color-dark-outline: #889392;
+  --color-dark-outline-variant: #3E4948;
+  --color-dark-inverse-surface: #E0E3E2;
+  --color-dark-inverse-on-surface: #2D3131;
+  --color-dark-inverse-primary: #016A6A;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Chivo", sans-serif;
+  --font-headline: "Chivo", sans-serif;
+  --font-title: "DM Sans", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 42px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 16px;
+  --text-title-lg--line-height: 22px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 14px;
+  --text-title-md--line-height: 20px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 13px;
+  --text-body-md--line-height: 18px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 16px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0.1px;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 100ms;
+  --transition-duration-surface-enter: 200ms;
+  --transition-duration-surface-exit: 150ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body.printing-labels * {
+    visibility: hidden;
+  }
+
+  body.printing-labels .print-sheet-only,
+  body.printing-labels .print-sheet-only * {
+    visibility: visible;
+  }
+
+  body.printing-labels .print-sheet-only {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 8mm;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

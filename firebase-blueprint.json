@@ -1,0 +1,271 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user account and active store workspace reference.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "minLength": 3, "maxLength": 160 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "defaultStoreId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "role": { "type": "string", "enum": ["Cashier", "Manager", "Owner"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "defaultStoreId", "role", "createdAt", "updatedAt"]
+    },
+    "Store": {
+      "title": "Store",
+      "description": "Tenant retail store workspace with category and branch configuration.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "category": { "type": "string", "enum": ["Pharmacy", "Cosmetics", "Gym", "Grocery", "Garments", "Electronics", "Bakery", "Restaurant", "Hardware", "Stationery", "AutoParts", "Salon", "PetShop", "Retail"] },
+        "activeBranch": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "branches": { "type": "array", "description": "List of store branch names (max 10)." },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "category", "activeBranch", "branches", "createdAt", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Catalog medicine/retail item with batch, expiry, and unit conversion ratios.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "brandName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "genericName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "dosageForm": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "department": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "manufacturer": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "ean13": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "batchNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "expiryDate": { "type": "string", "minLength": 3, "maxLength": 20 },
+        "status": { "type": "string", "enum": ["ok", "low", "expiring", "expired", "returned"] },
+        "boxesOnHand": { "type": "number" },
+        "stripsPerBox": { "type": "number" },
+        "tabsPerStrip": { "type": "number" },
+        "totalUnitsOnHand": { "type": "number" },
+        "unitLabel": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "singleUnitName": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "buyPrice": { "type": "number" },
+        "retailPrice": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "storeId", "brandName", "genericName", "dosageForm",
+        "manufacturer", "ean13", "batchNumber", "expiryDate", "status",
+        "boxesOnHand", "stripsPerBox", "tabsPerStrip", "totalUnitsOnHand",
+        "unitLabel", "singleUnitName", "buyPrice", "retailPrice",
+        "createdAt", "updatedAt"
+      ]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Completed POS sale invoice record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "invoiceNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "branch": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "cashierName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "paymentMethod": { "type": "string", "enum": ["Cash", "Card", "Digital", "Udhar"] },
+        "discountPct": { "type": "number" },
+        "discountAmount": { "type": "number" },
+        "subtotal": { "type": "number" },
+        "netTotal": { "type": "number" },
+        "costTotal": { "type": "number" },
+        "itemCount": { "type": "number" },
+        "itemsSummary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "customerName": { "type": "string", "maxLength": 100 },
+        "customerPhone": { "type": "string", "maxLength": 30 },
+        "amountPaid": { "type": "number" },
+        "changeReturned": { "type": "number" },
+        "balanceDue": { "type": "number" },
+        "clientTxnId": { "type": "string", "maxLength": 128 },
+        "editedAtIso": { "type": "string", "maxLength": 40 },
+        "editedBy": { "type": "string", "maxLength": 80 },
+        "editReason": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "storeId", "invoiceNumber", "branch", "cashierName",
+        "paymentMethod", "discountPct", "discountAmount", "subtotal",
+        "netTotal", "costTotal", "itemCount", "itemsSummary", "createdAt"
+      ]
+    },
+    "Expense": {
+      "title": "Expense",
+      "description": "Recorded store operating expense.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "amount": { "type": "number" },
+        "branch": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "storeId", "title", "amount", "branch", "createdAt"]
+    },
+    "PurchaseInvoice": {
+      "title": "PurchaseInvoice",
+      "description": "AI-extracted supplier purchase invoice pending or confirmed for stock.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "supplierName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "invoiceNumber": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "invoiceDate": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "printedTotal": { "type": "number" },
+        "verifiedTotal": { "type": "number" },
+        "status": { "type": "string", "enum": ["needs_review", "confirmed"] },
+        "lineCount": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "storeId", "supplierName", "invoiceNumber", "invoiceDate",
+        "printedTotal", "verifiedTotal", "status", "lineCount",
+        "createdAt", "updatedAt"
+      ]
+    },
+    "TeamMember": {
+      "title": "TeamMember",
+      "description": "Store staff member with branch assignment and role permissions.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "role": { "type": "string", "enum": ["Owner", "Manager", "Cashier", "Inventory"] },
+        "branchAndScope": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "maxDiscountPct": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "storeId", "name", "role", "branchAndScope", "maxDiscountPct", "createdAt"]
+    },
+    "Return": {
+      "title": "Return",
+      "description": "Processed customer return and inventory restock record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "returnNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "branch": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "cashierName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "refundMethod": { "type": "string", "enum": ["Cash", "Card", "Digital"] },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "refundTotal": { "type": "number" },
+        "costTotal": { "type": "number" },
+        "itemCount": { "type": "number" },
+        "restocked": { "type": "boolean" },
+        "itemsSummary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "storeId", "returnNumber", "branch", "cashierName",
+        "refundMethod", "reason", "refundTotal", "costTotal", "itemCount",
+        "restocked", "itemsSummary", "createdAt"
+      ]
+    },
+    "Reminder": {
+      "title": "Reminder",
+      "description": "Smart inventory, expiry, or supplier payable reminder.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "badgeLabel": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "severity": { "type": "string", "enum": ["warning", "error", "info"] },
+        "resolved": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "storeId", "title", "description", "badgeLabel", "severity", "resolved", "createdAt", "updatedAt"]
+    },
+    "UdharRecord": {
+      "title": "UdharRecord",
+      "description": "Customer credit (Udhar / Khata) ledger entry linked to POS sales or manual credit entries.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "storeId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "udharNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "invoiceNumber": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "branch": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "cashierName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "customerName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "customerPhone": { "type": "string", "minLength": 0, "maxLength": 30 },
+        "itemsSummary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "totalAmount": { "type": "number" },
+        "paidAmount": { "type": "number" },
+        "balanceAmount": { "type": "number" },
+        "status": { "type": "string", "enum": ["pending", "partial", "paid"] },
+        "lastRecoveryMethod": { "type": "string", "enum": ["None", "Cash", "Card", "Digital"] },
+        "notes": { "type": "string", "minLength": 0, "maxLength": 240 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId", "storeId", "udharNumber", "invoiceNumber", "branch",
+        "cashierName", "customerName", "customerPhone", "itemsSummary",
+        "totalAmount", "paidAmount", "balanceAmount", "status",
+        "lastRecoveryMethod", "notes", "createdAt", "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and workspace pointer."
+    },
+    "/stores/{storeId}": {
+      "schema": { "$ref": "#/entities/Store" },
+      "description": "Tenant retail store document."
+    },
+    "/stores/{storeId}/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Store product catalog and batch inventory."
+    },
+    "/stores/{storeId}/sales/{saleId}": {
+      "schema": { "$ref": "#/entities/Sale" },
+      "description": "Store POS sales ledger."
+    },
+    "/stores/{storeId}/returns/{returnId}": {
+      "schema": { "$ref": "#/entities/Return" },
+      "description": "Store customer returns and inventory restock ledger."
+    },
+    "/stores/{storeId}/expenses/{expenseId}": {
+      "schema": { "$ref": "#/entities/Expense" },
+      "description": "Store operating expenses ledger."
+    },
+    "/stores/{storeId}/purchaseInvoices/{invoiceId}": {
+      "schema": { "$ref": "#/entities/PurchaseInvoice" },
+      "description": "Store AI-parsed supplier purchase invoices."
+    },
+    "/stores/{storeId}/teamMembers/{memberId}": {
+      "schema": { "$ref": "#/entities/TeamMember" },
+      "description": "Store staff members and role caps."
+    },
+    "/stores/{storeId}/reminders/{reminderId}": {
+      "schema": { "$ref": "#/entities/Reminder" },
+      "description": "Store operational alerts and smart reminders."
+    },
+    "/stores/{storeId}/udharRecords/{udharId}": {
+      "schema": { "$ref": "#/entities/UdharRecord" },
+      "description": "Store customer Udhar / credit khata records and recovery tracking."
+    }
+  }
+}
